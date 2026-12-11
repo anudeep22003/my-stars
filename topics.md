@@ -204,7 +204,7 @@
 ## agent 
 
 - [FareedKhan-dev/all-rl-algorithms](https://github.com/FareedKhan-dev/all-rl-algorithms) - Implementation of all RL algorithms in a simpler way
-- [NexusFox88/iso-topology](https://github.com/NexusFox88/iso-topology) - Open-source architecture diagrams for coding agents. Describe a system, render locally, refine in Studio, and keep editing the saved project. Isometric and top-down SVG, CLI, MCP and Go.
+- [NexusFox88/iso-topology](https://github.com/NexusFox88/iso-topology) - Create, inspect and continuously edit beautiful 2.5D isometric architecture diagrams with coding agents. Official Skill, local CLI, MCP server and Studio editor. Open source, Apache-2.0.
 - [Shichun-Liu/Agent-Memory-Paper-List](https://github.com/Shichun-Liu/Agent-Memory-Paper-List) - The paper list of "Memory in the Age of AI Agents: A Survey"
 - [yologdev/yoyo-evolve](https://github.com/yologdev/yoyo-evolve) - A coding agent that evolves its own source, in public — 200 lines of Rust on day one, every commit since agent-written and tests-gated.
 - [shareAI-lab/learn-claude-code](https://github.com/shareAI-lab/learn-claude-code) - Bash is all you need -  A nano claude code–like 「agent harness」, built from 0 to 1
@@ -288,7 +288,7 @@
 
 ## ai-agents 
 
-- [NexusFox88/iso-topology](https://github.com/NexusFox88/iso-topology) - Open-source architecture diagrams for coding agents. Describe a system, render locally, refine in Studio, and keep editing the saved project. Isometric and top-down SVG, CLI, MCP and Go.
+- [NexusFox88/iso-topology](https://github.com/NexusFox88/iso-topology) - Create, inspect and continuously edit beautiful 2.5D isometric architecture diagrams with coding agents. Official Skill, local CLI, MCP server and Studio editor. Open source, Apache-2.0.
 - [EmergenceAI/Emergence-World](https://github.com/EmergenceAI/Emergence-World) - Emergence World: A world designed to reveal what no benchmark can: emergent intelligence.
 - [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) - Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
 - [dolthub/dolt](https://github.com/dolthub/dolt) - Dolt – Git for Data
@@ -762,7 +762,7 @@
 
 - [nats-io/nats.go](https://github.com/nats-io/nats.go) - Golang client for NATS, the cloud native messaging system.
 - [hajimehoshi/ebiten](https://github.com/hajimehoshi/ebiten) - A dead simple 2D game engine for Go
-- [NexusFox88/iso-topology](https://github.com/NexusFox88/iso-topology) - Open-source architecture diagrams for coding agents. Describe a system, render locally, refine in Studio, and keep editing the saved project. Isometric and top-down SVG, CLI, MCP and Go.
+- [NexusFox88/iso-topology](https://github.com/NexusFox88/iso-topology) - Create, inspect and continuously edit beautiful 2.5D isometric architecture diagrams with coding agents. Official Skill, local CLI, MCP server and Studio editor. Open source, Apache-2.0.
 - [kjkrol/goke](https://github.com/kjkrol/goke) - High-performance, zero-allocation ECS for Go. Cache-friendly data orchestrator with type-safe iterators.
 - [a8m/golang-cheat-sheet](https://github.com/a8m/golang-cheat-sheet) - An overview of Go syntax and features.
 - [ollama/ollama](https://github.com/ollama/ollama) - Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
@@ -773,7 +773,7 @@
 - [skp2001vn/go-concurrency-examples](https://github.com/skp2001vn/go-concurrency-examples) - Concurrency examples such as batchers, connection pools, pub/sub brokers, rate limiters, bank accounts, inventory, lazy initialization, bounded queues, pipelines
 - [nats-io/nats.go](https://github.com/nats-io/nats.go) - Golang client for NATS, the cloud native messaging system.
 - [hajimehoshi/ebiten](https://github.com/hajimehoshi/ebiten) - A dead simple 2D game engine for Go
-- [NexusFox88/iso-topology](https://github.com/NexusFox88/iso-topology) - Open-source architecture diagrams for coding agents. Describe a system, render locally, refine in Studio, and keep editing the saved project. Isometric and top-down SVG, CLI, MCP and Go.
+- [NexusFox88/iso-topology](https://github.com/NexusFox88/iso-topology) - Create, inspect and continuously edit beautiful 2.5D isometric architecture diagrams with coding agents. Official Skill, local CLI, MCP server and Studio editor. Open source, Apache-2.0.
 - [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) - 🧱 easy, fast, programmable and local-first microVM runtime and library
 - [a8m/golang-cheat-sheet](https://github.com/a8m/golang-cheat-sheet) - An overview of Go syntax and features.
 - [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) - Curated list of project-based tutorials
@@ -1013,7 +1013,7 @@
 
 ## mcp 
 
-- [NexusFox88/iso-topology](https://github.com/NexusFox88/iso-topology) - Open-source architecture diagrams for coding agents. Describe a system, render locally, refine in Studio, and keep editing the saved project. Isometric and top-down SVG, CLI, MCP and Go.
+- [NexusFox88/iso-topology](https://github.com/NexusFox88/iso-topology) - Create, inspect and continuously edit beautiful 2.5D isometric architecture diagrams with coding agents. Official Skill, local CLI, MCP server and Studio editor. Open source, Apache-2.0.
 - [a2ui-project/a2ui](https://github.com/a2ui-project/a2ui) - Open-source generative UI framework: agents stream layout data, and apps render it with native components in React, Angular, Lit, Flutter, SwiftUI and Jetpack Compose.
 - [MiguelsPizza/WebMCP](https://github.com/MiguelsPizza/WebMCP) - Bringing the power of MCP to the web
 - [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) - Playwright MCP server
