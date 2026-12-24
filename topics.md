@@ -1158,6 +1158,7 @@
 
 ## others 
 
+- [jepsen-io/jepsen](https://github.com/jepsen-io/jepsen) - A framework for distributed systems verification, with fault injection
 - [ThreeDotsLabs/bento](https://github.com/ThreeDotsLabs/bento) - An agent multiplexer and a full IDE in one window
 - [Sean-Der/webWaiter](https://github.com/Sean-Der/webWaiter) - A simple threaded HTTP server
 - [facebookresearch/universal-brain](https://github.com/facebookresearch/universal-brain) - Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS
