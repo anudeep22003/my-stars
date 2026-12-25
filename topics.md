@@ -286,7 +286,7 @@
 
 ## ai-agents 
 
-- [NexusFox88/iso-topology](https://github.com/NexusFox88/iso-topology) - Draw and edit isometric cloud architecture diagrams with a coding agent. Local CLI, MCP server and Studio editor. Keep the source and layout in Git and export SVG.
+- [NexusFox88/iso-topology](https://github.com/NexusFox88/iso-topology) - Draw and edit cloud architecture diagrams with a coding agent. Render a flat topology and a 2.5D isometric view from one project. Review changed connections in Git. Local CLI, MCP server and Studio.
 - [EmergenceAI/Emergence-World](https://github.com/EmergenceAI/Emergence-World) - Emergence World: A world designed to reveal what no benchmark can: emergent intelligence.
 - [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) - Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
 - [dolthub/dolt](https://github.com/dolthub/dolt) - Dolt – Git for Data
@@ -761,7 +761,7 @@
 - [ThreeDotsLabs/watermill](https://github.com/ThreeDotsLabs/watermill) - Building event-driven applications the easy way in Go.
 - [nats-io/nats.go](https://github.com/nats-io/nats.go) - Golang client for NATS, the cloud native messaging system.
 - [hajimehoshi/ebiten](https://github.com/hajimehoshi/ebiten) - A dead simple 2D game engine for Go
-- [NexusFox88/iso-topology](https://github.com/NexusFox88/iso-topology) - Draw and edit isometric cloud architecture diagrams with a coding agent. Local CLI, MCP server and Studio editor. Keep the source and layout in Git and export SVG.
+- [NexusFox88/iso-topology](https://github.com/NexusFox88/iso-topology) - Draw and edit cloud architecture diagrams with a coding agent. Render a flat topology and a 2.5D isometric view from one project. Review changed connections in Git. Local CLI, MCP server and Studio.
 - [kjkrol/goke](https://github.com/kjkrol/goke) - High-performance, zero-allocation ECS for Go. Cache-friendly data orchestrator with type-safe iterators.
 - [a8m/golang-cheat-sheet](https://github.com/a8m/golang-cheat-sheet) - An overview of Go syntax and features.
 - [ollama/ollama](https://github.com/ollama/ollama) - Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
@@ -1012,7 +1012,7 @@
 
 ## mcp 
 
-- [NexusFox88/iso-topology](https://github.com/NexusFox88/iso-topology) - Draw and edit isometric cloud architecture diagrams with a coding agent. Local CLI, MCP server and Studio editor. Keep the source and layout in Git and export SVG.
+- [NexusFox88/iso-topology](https://github.com/NexusFox88/iso-topology) - Draw and edit cloud architecture diagrams with a coding agent. Render a flat topology and a 2.5D isometric view from one project. Review changed connections in Git. Local CLI, MCP server and Studio.
 - [a2ui-project/a2ui](https://github.com/a2ui-project/a2ui) - Open-source generative UI framework: agents stream layout data, and apps render it with native components in React, Angular, Lit, Flutter, SwiftUI and Jetpack Compose.
 - [MiguelsPizza/WebMCP](https://github.com/MiguelsPizza/WebMCP) - Bringing the power of MCP to the web
 - [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) - Playwright MCP server
@@ -1029,7 +1029,7 @@
 
 ## mcp-server 
 
-- [NexusFox88/iso-topology](https://github.com/NexusFox88/iso-topology) - Draw and edit isometric cloud architecture diagrams with a coding agent. Local CLI, MCP server and Studio editor. Keep the source and layout in Git and export SVG.
+- [NexusFox88/iso-topology](https://github.com/NexusFox88/iso-topology) - Draw and edit cloud architecture diagrams with a coding agent. Render a flat topology and a 2.5D isometric view from one project. Review changed connections in Git. Local CLI, MCP server and Studio.
 - [n8n-io/n8n](https://github.com/n8n-io/n8n) - Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.
 
 ## microservices 
