@@ -1166,6 +1166,8 @@
 
 ## others 
 
+- [cloudspannerecosystem/spannercg](https://github.com/cloudspannerecosystem/spannercg) - Spanner Code Graph empowers coding agents with enterprise codebase context.
+- [radixark/miles](https://github.com/radixark/miles) - Miles is an enterprise-facing reinforcement learning framework for LLM and VLM post-training, forked from and co-evolving with slime.
 - [jepsen-io/jepsen](https://github.com/jepsen-io/jepsen) - A framework for distributed systems verification, with fault injection
 - [ThreeDotsLabs/bento](https://github.com/ThreeDotsLabs/bento) - An agent multiplexer and a full IDE in one window
 - [Sean-Der/webWaiter](https://github.com/Sean-Der/webWaiter) - A simple threaded HTTP server
